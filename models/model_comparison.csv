@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1 Score
+Logistic Regression,1.0,1.0,1.0,1.0
+Linear SVM,1.0,1.0,1.0,1.0
+Random Forest,1.0,1.0,1.0,1.0
+Naive Bayes,0.9833333333333333,0.9852941176470588,0.9833333333333333,0.9832589285714286

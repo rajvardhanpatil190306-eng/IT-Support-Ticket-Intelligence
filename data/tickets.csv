@@ -1,0 +1,61 @@
+ticket,category,priority
+"My laptop is not connecting to WiFi",Network,Medium
+"Internet connection is completely down",Network,High
+"VPN is not connecting",Network,High
+"WiFi keeps disconnecting",Network,Medium
+"Office network is extremely slow",Network,Medium
+"Cannot connect to company network",Network,High
+"Ethernet connection is not working",Network,Medium
+"Network connection dropped during an important meeting",Network,High
+"My laptop screen is broken",Hardware,High
+"Keyboard is not working",Hardware,Medium
+"Mouse is not responding",Hardware,Low
+"Laptop battery is not charging",Hardware,High
+"Computer is overheating",Hardware,High
+"Monitor is flickering",Hardware,Medium
+"Laptop speaker is not working",Hardware,Low
+"Hard drive is making strange noises",Hardware,High
+"Microsoft Word keeps crashing",Software,Medium
+"Excel is not opening",Software,Medium
+"Unable to install required software",Software,Medium
+"Application crashes whenever I open it",Software,High
+"Windows update failed",Software,Medium
+"Software installation is failing",Software,Medium
+"My application is showing an error",Software,Low
+"The application stopped working before my presentation",Software,High
+"I forgot my password",Account/Login,Medium
+"My account is locked",Account/Login,High
+"Unable to login to my account",Account/Login,High
+"Password reset is not working",Account/Login,Medium
+"Login credentials are not accepted",Account/Login,High
+"Cannot access employee account",Account/Login,High
+"I need to change my password",Account/Login,Low
+"Authentication failed",Account/Login,Medium
+"Emails are not being received",Email,High
+"Unable to send emails",Email,High
+"My mailbox is full",Email,Medium
+"Email application is not opening",Email,Medium
+"Emails are going to spam",Email,Low
+"Cannot access my inbox",Email,High
+"Email attachments are not downloading",Email,Medium
+"Email is very slow",Email,Low
+"Printer is not working",Printer,Medium
+"Unable to print document",Printer,Medium
+"Printer is showing offline",Printer,Medium
+"Printer is out of paper",Printer,Low
+"Print quality is poor",Printer,Low
+"Printer is not detected",Printer,Medium
+"Network printer cannot be accessed",Printer,High
+"Printer is printing blank pages",Printer,Medium
+"I think my computer has a virus",Security,High
+"I received a suspicious email",Security,High
+"My account may have been hacked",Security,High
+"Detected suspicious activity on my account",Security,High
+"Computer is showing a security warning",Security,Medium
+"I clicked on a suspicious link",Security,High
+"Possible malware detected",Security,High
+"I received a phishing email",Security,High
+"I need general technical assistance",Other,Low
+"Something is wrong with my computer",Other,Medium
+"I need help with my system",Other,Low
+"Technical issue with my workstation",Other,Medium
