@@ -50,14 +50,14 @@ Categories include:
 - Security
 - Other
 
-# Portfolio Kit: IT Support Ticket Intelligence System
+## Portfolio Kit: IT Support Ticket Intelligence System
 
-## Resume bullets
+### Resume bullets
 - Built an NLP application that predicts the category and priority of IT support tickets using TF-IDF and Scikit-learn.
 - Compared Logistic Regression, Naive Bayes, Linear SVM and Random Forest, selecting the classifier by F1-score.
 - Developed a Streamlit dashboard with team assignment and suggested resolutions, using a synthetic dataset of 1,200 tickets.
 
-## LinkedIn post
+### LinkedIn post
 🎫 My new project: IT Support Ticket Intelligence System!
 
 It reads an IT support ticket, predicts its category and priority, assigns a support team and suggests a resolution.
@@ -70,7 +70,7 @@ Feedback is welcome!
 
 #MachineLearning #NLP #Python #Streamlit #DataScience
 
-## 30-second interview pitch
+### 30-second interview pitch
 "Support teams have to sort incoming tickets before anyone can fix them. I built an app that predicts a ticket's category and priority from its text, then routes it to a team and suggests a fix. I compared four models by F1-score. The data is synthetic, so my next step would be testing on real tickets."
 
 
